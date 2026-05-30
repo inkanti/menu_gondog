@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🐕 Menu Gondog 🐕</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%); 
+        padding: 20px; 
+        min-height: 100vh;
+    }
+    .container { max-width: 700px; margin: 0 auto; }
+    h1 { 
+        text-align: center; 
+        color: #e65100; 
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.1); 
+        font-size: 2.8em; 
+        margin-bottom: 5px;
+        letter-spacing: 2px;
+    }
+    .subtitle { 
+        text-align: center; 
+        color: #bf360c; 
+        font-size: 1.2em; 
+        margin-bottom: 30px;
+        font-style: italic;
+    }
+    table { 
+        width: 100%; 
+        max-width: 700px; 
+        margin: 0 auto; 
+        border-collapse: collapse; 
+        box-shadow: 0 8px 25px rgba(230,81,0,0.15); 
+        border-radius: 16px; 
+        overflow: hidden; 
+        background: white; 
+    }
+    th { 
+        background: linear-gradient(135deg, #e65100, #bf360c); 
+        color: white; 
+        padding: 16px; 
+        font-size: 1.1em; 
+        text-transform: uppercase; 
+        letter-spacing: 1.5px; 
+    }
+    td { 
+        padding: 14px 18px; 
+        border-bottom: 1px solid #ffe0b2; 
+    }
+    tr:nth-child(even) { background: #fff8e1; }
+    tr:hover { background: #ffe0b2; transition: 0.3s; }
+    .categoria { 
+        font-weight: bold; 
+        color: #e65100; 
+        font-size: 1.05em; 
+    }
+    .icono { 
+        font-size: 1.8em; 
+        text-align: center; 
+    }
+    .producto { 
+        font-weight: 600; 
+        color: #333; 
+    }
+    .precio { 
+        font-weight: bold; 
+        color: #2e7d32; 
+        text-align: right; 
+        font-size: 1.2em; 
+    }
+    .footer { 
+        text-align: center; 
+        margin-top: 25px; 
+        color: #e65100; 
+        font-size: 1.1em; 
+        font-weight: bold;
+    }
+    .footer-icon { font-size: 1.5em; }
+
+    @media (max-width: 600px) {
+        table { font-size: 0.9em; }
+        th, td { padding: 10px 12px; }
+        h1 { font-size: 2em; }
+    }
+
+    @media print {
+        body { background: white; }
+        table { box-shadow: none; border: 1px solid #ddd; }
+    }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🐕 Menu Gondog 🐕</h1>
+<div class="subtitle">¡El sabor que te hace mover la cola!</div>
+<table>
+    <tr><th>Categoría</th><th>Icono</th><th>Producto</th><th>Precio</th></tr>
+
+    <tr>
+        <td class="categoria">🌭 Comida y Snacks</td>
+        <td class="icono">🌭</td>
+        <td class="producto">Hot dog tradicional</td>
+        <td class="precio">$2.00</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🌭 Comida y Snacks</td>
+        <td class="icono">🌶️</td>
+        <td class="producto">Chilli dog</td>
+        <td class="precio">$2.50</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🌭 Comida y Snacks</td>
+        <td class="icono">🥓</td>
+        <td class="producto">Bacon dog</td>
+        <td class="precio">$2.75</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🌭 Comida y Snacks</td>
+        <td class="icono">🧀</td>
+        <td class="producto">Nachos</td>
+        <td class="precio">$2.00</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🍧 Minutas</td>
+        <td class="icono">🍧</td>
+        <td class="producto">Minuta de sabor</td>
+        <td class="precio">$0.50</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🍧 Minutas</td>
+        <td class="icono">🥛</td>
+        <td class="producto">Minuta con leche condensada</td>
+        <td class="precio">$0.75</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🍧 Minutas</td>
+        <td class="icono">🍋</td>
+        <td class="producto">Minuta de limón</td>
+        <td class="precio">$0.75</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🍧 Minutas</td>
+        <td class="icono">🍸</td>
+        <td class="producto">Minuta con piquete</td>
+        <td class="precio">$1.25</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🥤 Bebidas</td>
+        <td class="icono">🍹</td>
+        <td class="producto">Fresco de Horchata o ensalada</td>
+        <td class="precio">$0.40</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🥤 Bebidas</td>
+        <td class="icono">🥤</td>
+        <td class="producto">Soda en lata</td>
+        <td class="precio">$0.90</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🥤 Bebidas</td>
+        <td class="icono">🍺</td>
+        <td class="producto">Cerveza pequeña</td>
+        <td class="precio">$1.50</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🥤 Bebidas</td>
+        <td class="icono">🍻</td>
+        <td class="producto">Cerveza grande</td>
+        <td class="precio">$1.75</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🍫 Postres</td>
+        <td class="icono">🍫</td>
+        <td class="producto">Brownie</td>
+        <td class="precio">$1.00</td>
+    </tr>
+
+    <tr>
+        <td class="categoria">🍫 Postres</td>
+        <td class="icono">🍨</td>
+        <td class="producto">Brownie + helado</td>
+        <td class="precio">$1.35</td>
+    </tr>
+
+</table>
+<div class="footer"><span class="footer-icon">🐕</span> Gondog — ¡Disfruta cada mordida! <span class="footer-icon">🐕</span></div>
+</div>
+</body>
+</html>
